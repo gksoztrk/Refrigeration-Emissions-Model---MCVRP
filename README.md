@@ -1,6 +1,6 @@
 # Refrigeration model
 
-This folder holds the thermal model of the frozen compartment of a multi-compartment delivery vehicle. It covers Section 2.2 of the paper, *Estimation of Refrigeration Emissions*, and the door-opening example of Section 4.2.
+This repository holds the thermal model of the frozen compartment of a multi-compartment delivery vehicle presented in "Reducing the Carbon Footprint of Multi-Compartment Vehicles: A Dynamic Refrigeration Model for Sustainable Distribution". It covers Section 2.2 of the paper, *Estimation of Refrigeration Emissions*, and the door-opening example of Section 4.2.
 
 The notebook `refrigeration_model.ipynb` contains:
 
